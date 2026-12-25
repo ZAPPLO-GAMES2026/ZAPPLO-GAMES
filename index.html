@@ -1,65 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ZAPPLO GAMES</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b13">
+  <meta name="description" content="ZAPPLO GAMES — عالم ألعابنا يبدأ من هنا. اكتشف ألعابنا القادمة.">
+  <title>ZAPPLO GAMES | Official</title>
   <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: #10131c;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    header {
-      padding: 35px 15px;
-      background: #191f2d;
-      border-bottom: 2px solid #e8a52b;
-    }
-    h1 { font-size: 38px; margin: 0; }
-    header p { color: #bbb; }
-    main { padding: 35px 15px; }
-    .game {
-      max-width: 500px;
-      margin: auto;
-      padding: 25px;
-      background: #1c2433;
-      border: 1px solid #39465d;
-      border-radius: 18px;
-    }
-    .game h2 { font-size: 26px; }
-    .play {
-      display: inline-block;
-      margin-top: 15px;
-      padding: 15px 35px;
-      background: #e8a52b;
-      color: #111;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 10px;
-      font-size: 19px;
-    }
-    footer { padding: 25px; color: #888; }
+    :root{--bg:#090b13;--panel:#111522;--panel2:#171d2d;--text:#f4f6ff;--muted:#9ba5bd;--purple:#8b5cf6;--blue:#36bafa;--line:#252d42}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(ellipse at 75% -10%,#29205a 0,transparent 36%),radial-gradient(ellipse at 5% 30%,#102b46 0,transparent 28%),var(--bg);color:var(--text);font-family:Arial,Tahoma,sans-serif;min-height:100vh}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,92%);margin:auto}
+    header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:1px;font-size:20px;direction:ltr}
+    .logo{width:39px;height:39px;border-radius:12px;background:linear-gradient(135deg,var(--purple),var(--blue));display:grid;place-items:center;box-shadow:0 0 28px #7656ed55;font-size:19px}
+    nav{display:flex;gap:25px;color:var(--muted);font-size:14px}
+    nav a:hover{color:white}
+    .lang{background:#ffffff0b;border:1px solid var(--line);color:white;border-radius:10px;padding:9px 13px;cursor:pointer}
+    .hero{padding:86px 0 65px;text-align:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:#c5b7ff;border:1px solid #8b5cf644;background:#8b5cf615;padding:8px 13px;border-radius:99px;font-size:12px;font-weight:bold}
+    .dot{width:7px;height:7px;background:#a78bfa;border-radius:50%;box-shadow:0 0 12px #a78bfa}
+    h1{font-size:clamp(42px,8vw,82px);line-height:1;margin:24px 0 16px;letter-spacing:2px;direction:ltr}
+    h1 span{background:linear-gradient(90deg,#a78bfa,#49c6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .sub{max-width:620px;margin:0 auto;color:var(--muted);font-size:17px;line-height:1.9}
+    .hero-actions{display:flex;justify-content:center;gap:12px;margin-top:30px;flex-wrap:wrap}
+    .btn{padding:13px 20px;border-radius:12px;font-weight:bold;border:1px solid var(--line);background:#ffffff0a}
+    .btn.primary{background:linear-gradient(100deg,#7650e8,#258fc9);border:0;box-shadow:0 10px 35px #6044d833}
+    .section-head{display:flex;justify-content:space-between;align-items:end;margin:10px 0 20px}
+    h2{font-size:25px;margin:0 0 7px}
+    .section-head p{margin:0;color:var(--muted);font-size:13px}
+    .soon{border:1px solid var(--line);background:linear-gradient(145deg,#151a2a,#0e121d);border-radius:20px;padding:25px;display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center;overflow:hidden;position:relative}
+    .game-card{color:inherit;cursor:pointer;transition:transform .2s,border-color .2s}.game-card:hover{transform:translateY(-3px);border-color:#7650e8}.game-card .btn{display:inline-block}.game-art{background:radial-gradient(circle at 50% 45%,#48327f 0,#211b43 45%,#102a42 100%)}.game-mark{z-index:1;display:flex;align-items:center;gap:12px;direction:ltr;letter-spacing:1px;text-shadow:0 0 24px #66caff88}.game-z{font-size:76px;font-weight:1000;color:#a78bfa}.game-mark strong{font-size:27px;line-height:1.05}.game-mark small{font-size:17px;color:#49c6ff;letter-spacing:4px}.game-runner{font-size:54px;color:#49c6ff;margin-left:8px}.soon:after{content:"";position:absolute;width:250px;height:250px;background:#7650e822;filter:blur(55px);left:-80px;top:-90px}
+    .art{height:230px;border-radius:15px;background:linear-gradient(135deg,#211b43,#102a42);display:grid;place-items:center;position:relative;overflow:hidden;border:1px solid #ffffff12}
+    .art:before,.art:after{content:"";position:absolute;border:1px solid #ffffff16;border-radius:50%;width:210px;height:210px}
+    .art:after{width:150px;height:150px}
+    .art-logo{font-size:34px;font-weight:1000;letter-spacing:3px;direction:ltr;text-shadow:0 0 30px #66caff88;z-index:1}
+    .tag{display:inline-block;color:#c4b5fd;background:#8b5cf622;border:1px solid #8b5cf644;padding:6px 10px;border-radius:8px;font-size:11px;font-weight:bold}
+    .soon h3{font-size:26px;margin:14px 0 8px}
+    .soon p{color:var(--muted);line-height:1.8;margin:0 0 17px}
+    .disabled{display:inline-block;padding:10px 15px;border-radius:10px;background:#ffffff0a;color:#7f899f;border:1px solid #ffffff12;font-size:13px;cursor:not-allowed}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:16px 0 70px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;min-height:160px}
+    .placeholder{height:75px;border-radius:11px;background:linear-gradient(120deg,#171d31,#121a27);display:grid;place-items:center;color:#59647c;font-size:25px;margin-bottom:13px}
+    .card h3{font-size:15px;margin:0 0 6px}
+    .card p{font-size:12px;color:var(--muted);margin:0;line-height:1.6}
+    footer{border-top:1px solid #ffffff12;padding:25px 0;color:#7f899f;font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:700px){header{height:68px}nav{display:none}.hero{padding:65px 0 48px}.sub{font-size:15px}.soon{grid-template-columns:1fr;padding:16px}.art{height:180px}.grid{grid-template-columns:1fr 1fr}.section-head{align-items:start;gap:10px;flex-direction:column}}
+    @media(max-width:420px){.grid{grid-template-columns:1fr}.brand{font-size:17px}}
   </style>
 </head>
 <body>
-  <header>
-    <h1>ZAPPLO GAMES</h1>
-    <p>عالم الألعاب يبدأ من هنا</p>
+  <header class="wrap">
+    <a class="brand" href="#" aria-label="ZAPPLO GAMES home"><span class="logo">Z</span><span>ZAPPLO <span style="color:#8f9ab2">GAMES</span></span></a>
+    <nav><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#games" data-ar="ألعابنا" data-en="Our Games">ألعابنا</a><a href="#about" data-ar="من نحن" data-en="About">من نحن</a></nav>
+    <button class="lang" id="langBtn" type="button">English</button>
   </header>
 
-  <main>
-    <div class="game">
-      <h2>ZAPPLO PARKOUR</h2>
-      <p>استعد للمغامرة وتحدَّ مهاراتك!</p>
-      <a class="play" href="ZAPPLO-PARKOUR.html">العب الآن</a>
-    </div>
-  </main>
+  <main class="wrap">
+    <section class="hero" id="home">
+      <div class="eyebrow"><span class="dot"></span><span data-ar="استوديو ألعاب مستقل" data-en="INDEPENDENT GAME STUDIO">استوديو ألعاب مستقل</span></div>
+      <h1><span>ZAPPLO</span><br>GAMES</h1>
+      <p class="sub" data-ar="نحن نصنع عوالم وتجارب ألعاب جديدة. تابعنا لاكتشاف ألعاب ZAPPLO القادمة." data-en="We create new worlds and gaming experiences. Follow along to discover upcoming ZAPPLO games.">نحن نصنع عوالم وتجارب ألعاب جديدة. تابعنا لاكتشاف ألعاب ZAPPLO القادمة.</p>
+      <div class="hero-actions"><a class="btn primary" href="#games" data-ar="اكتشف ألعابنا" data-en="Explore our games">اكتشف ألعابنا</a><a class="btn" href="#about" data-ar="عن ZAPPLO" data-en="About ZAPPLO">عن ZAPPLO</a></div>
+    </section>
 
-  <footer>
-    © 2026 ZAPPLO GAMES
-  </footer>
+    <section id="games">
+      <div class="section-head"><div><h2 data-ar="ألعابنا" data-en="Our Games">ألعابنا</h2><p data-ar="اكتشف ألعاب ZAPPLO المتاحة." data-en="Discover available ZAPPLO games.">اكتشف ألعاب ZAPPLO المتاحة.</p></div><span class="tag">COMING SOON</span></div>
+      <a class="soon game-card" href="game-zapplo-parkour.html" aria-label="ZAPPLO PARKOUR details">
+        <div class="art game-art"><div class="game-mark"><span class="game-z">Z</span><strong>ZAPPLO<br><small>PARKOUR</small></strong><span class="game-runner">↗</span></div></div>
+        <div><span class="tag" data-ar="متاحة للعب" data-en="PLAYABLE NOW">متاحة للعب</span><h3>ZAPPLO PARKOUR</h3><p data-ar="اقفز وتسلق واندفع عبر 30 مرحلة في 3 عوالم مختلفة. اضغط لمعرفة تفاصيل اللعبة." data-en="Jump, climb and dash through 30 levels across 3 different worlds. Select to view game details.">اقفز وتسلق واندفع عبر 30 مرحلة في 3 عوالم مختلفة. اضغط لمعرفة تفاصيل اللعبة.</p><span class="btn primary" data-ar="عرض تفاصيل اللعبة ←" data-en="View game details →">عرض تفاصيل اللعبة ←</span></div>
+      </a>
+    </section>
+
+    <section id="about" style="padding-top:38px">
+      <div class="section-head"><div><h2 data-ar="داخل عالم ZAPPLO" data-en="Inside ZAPPLO">داخل عالم ZAPPLO</h2><p data-ar="مساحة مخصصة لمشاريعنا وإصداراتنا المستقبلية." data-en="A home for our future projects and releases.">مساحة مخصصة لمشاريعنا وإصداراتنا المستقبلية.</p></div></div>
+      <div class="grid">
+        <article class="card"><div class="placeholder">✦</div><h3 data-ar="ألعاب أصلية" data-en="Original Games">ألعاب أصلية</h3><p data-ar="مشاريع من تطوير ZAPPLO." data-en="Projects developed by ZAPPLO.">مشاريع من تطوير ZAPPLO.</p></article>
+        <article class="card"><div class="placeholder">⬇</div><h3 data-ar="تحميل مباشر" data-en="Direct Downloads">تحميل مباشر</h3><p data-ar="روابط APK الرسمية عند توفر الإصدارات." data-en="Official APK links when releases are available.">روابط APK الرسمية عند توفر الإصدارات.</p></article>
+        <article class="card"><div class="placeholder">◈</div><h3 data-ar="تحديثات مستمرة" data-en="Updates">تحديثات مستمرة</h3><p data-ar="أخبار وتفاصيل كل إصدار جديد." data-en="News and details for every new release.">أخبار وتفاصيل كل إصدار جديد.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>© 2026 ZAPPLO GAMES. <span data-ar="جميع الحقوق محفوظة." data-en="All rights reserved.">جميع الحقوق محفوظة.</span></span><span data-ar="موقع رسمي — لعبة ZAPPLO PARKOUR متاحة للعب." data-en="Official website — ZAPPLO PARKOUR is available to play.">موقع رسمي — لعبة ZAPPLO PARKOUR متاحة للعب.</span></div></footer>
+  <script>
+    const btn=document.getElementById('langBtn');
+    let lang='ar';
+    btn.addEventListener('click',()=>{
+      lang=lang==='ar'?'en':'ar';
+      document.documentElement.lang=lang;
+      document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+      document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset[lang]);
+      btn.textContent=lang==='ar'?'English':'العربية';
+    });
+  </script>
 </body>
 </html>
